@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Transactions — LedgerNest</title>
+<meta name="description" content="Search and filter every household transaction by month and category.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="ledger.js"></script>
+</head>
+<body>
+<header class="masthead" id="masthead"></header>
+<main>
+  <h1>Transactions</h1>
+  <p class="page-sub">Every transaction of the household, month by month, with a running balance. Search by note or filter by month and category.</p>
+
+  <div class="card">
+    <div class="controls">
+      <label for="month">Month</label>
+      <select id="month" aria-label="Choose month"></select>
+      <label for="cat">Category</label>
+      <select id="cat" aria-label="Filter by category"><option value="">All categories</option></select>
+      <label for="q">Search</label>
+      <input type="search" id="q" placeholder="e.g. fuel, market, mortgage" style="flex:1;min-width:180px" aria-label="Search transactions">
+      <button class="chip" id="btn-clear" type="button">Clear filters</button>
+    </div>
+    <p style="font-size:0.85rem;color:var(--ink-soft)" id="count"></p>
+    <div style="overflow-x:auto">
+      <table>
+        <thead><tr><th>Date</th><th>Description</th><th>Category</th><th class="num">Amount</th><th class="num">Balance</th></tr></thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </div>
+  </div>
+</main>
+<footer class="site" id="footer"></footer>
+</body>
+</html>

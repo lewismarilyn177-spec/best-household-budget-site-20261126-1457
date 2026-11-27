@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Categories & Budgets — LedgerNest</title>
+<meta name="description" content="Compare planned budgets with actual spending per category and adjust the plan.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="categories.js"></script>
+</head>
+<body>
+<header class="masthead" id="masthead"></header>
+<main>
+  <h1>Categories &amp; Budgets</h1>
+  <p class="page-sub">The household's plan versus reality, category by category. Adjust any monthly budget below — every figure and badge updates instantly.</p>
+
+  <div class="controls">
+    <label for="month">Month</label>
+    <select id="month" aria-label="Choose month"></select>
+    <span id="plan-total" style="font-size:0.85rem;color:var(--ink-soft)"></span>
+  </div>
+
+  <div class="card" id="cat-list"></div>
+
+  <div class="card" style="margin-top:16px">
+    <h2>What the plan looks like now <span class="hint">after your edits</span></h2>
+    <div class="chart-wrap" id="plan-donut"></div>
+    <div class="legend" id="plan-legend"></div>
+  </div>
+</main>
+<footer class="site" id="footer"></footer>
+</body>
+</html>

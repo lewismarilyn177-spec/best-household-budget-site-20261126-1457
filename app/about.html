@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How It Works — LedgerNest</title>
+<meta name="description" content="How LedgerNest tracks a household budget: the data, the plan and the tools on each page.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="ui.js"></script>
+</head>
+<body>
+<header class="masthead" id="masthead"></header>
+<script type="module">
+  import { renderChrome } from './ui.js';
+  renderChrome('about.html');
+</script>
+<main>
+  <h1>How It Works</h1>
+  <p class="page-sub">A tour of the studio: what each page does and how the numbers connect.</p>
+
+  <section class="card">
+    <h2>The six pages</h2>
+    <table>
+      <thead><tr><th>Page</th><th>What it answers</th><th>Interactive tools</th></tr></thead>
+      <tbody>
+        <tr><td><a href="index.html">Dashboard</a></td><td>Where does the money stand this month?</td><td>Month selector, 12-month savings trend toggle, hoverable charts</td></tr>
+        <tr><td><a href="transactions.html">Transactions</a></td><td>What did we actually buy, and when?</td><td>Month + category filters, live text search, running balance</td></tr>
+        <tr><td><a href="categories.html">Categories</a></td><td>Does spending match the plan per category?</td><td>Editable monthly budgets — badges and the plan donut update instantly</td></tr>
+        <tr><td><a href="savings.html">Savings</a></td><td>Are we on track for our goals?</td><td>What-if planner: extra saving, expected return, years ahead</td></tr>
+        <tr><td><a href="tips.html">Tips &amp; Guides</a></td><td>What should we do differently?</td><td>50/30/20 calculator with this household's real December figures</td></tr>
+        <tr><td><a href="about.html">How It Works</a></td><td>How does the studio fit together?</td><td>This guide</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="grid cols-2" style="margin-top:16px">
+    <div class="card">
+      <h2>One source of truth</h2>
+      <p style="font-size:0.9rem;color:var(--ink-soft)">Every page reads the same dataset: 12 months of 2026 for the Alvarez household — a steady $4,850 salary, freelance work that varies month to month, and 11 recurring bills plus realistic one-off purchases in 12 categories. When the dashboard says December spending is $X, the transactions ledger, the category bars and the budget-health table all agree, because they compute from the same file.</p>
+      <p style="font-size:0.9rem;color:var(--ink-soft)">Category budgets total $4,303 a month against a typical take-home of $4,860–$5,700, leaving a savings rate that swings between roughly 12% and 28% — high in quiet months, tighter in July's road trip and December's holidays.</p>
+    </div>
+    <div class="card">
+      <h2>Runs anywhere, instantly</h2>
+      <p style="font-size:0.9rem;color:var(--ink-soft)">LedgerNest is plain files: HTML, CSS and hand-written JavaScript modules — no framework, no build step, no network calls. The charts are original SVG renderers in <code>charts.js</code>, the layout adapts to a phone without a separate app, and the whole first load is a few dozen kilobytes, so it opens as fast on a phone's data connection as it does at home.</p>
+      <p style="font-size:0.9rem;color:var(--ink-soft)">All figures are illustrative demo data, prepared to show how a real household budget studio behaves.</p>
+    </div>
+  </section>
+</main>
+<footer class="site" id="footer"></footer>
+</body>
+</html>
